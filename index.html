@@ -856,8 +856,76 @@ button,.btn,.tabs button,.title,.outputname,.value{font-weight:500;letter-spacin
  .hero .reviewing .summary-pair{font-size:11.5px}
 }
 </style>
+<style>
+#pricing{--display:"SF Pro Display",-apple-system,BlinkMacSystemFont,"Inter",sans-serif;
+ color:#101f3d;background:linear-gradient(180deg,#f6faff,white 62%);border-top:1px solid #eaf1fa;
+ padding:clamp(74px,6.6vw,104px) 0 clamp(80px,7vw,114px);text-align:center;font:400 16px/1.5 var(--face)}
+#pricing .plan-wrap{width:min(1200px,86%);margin:auto}
+#pricing h2{font:600 clamp(40px,4vw,56px)/1.08 var(--display);letter-spacing:-.018em;margin:0}
+#pricing h2 span,#pricing strong{color:var(--accent)}
+#pricing p{max-width:none;letter-spacing:-.012em;font:400 17px/1.5 var(--face);color:#435673;text-wrap:pretty;margin:0}
+#pricing .plan-note{margin:14px auto 26px;font-size:18px;text-wrap:balance}
+#pricing .plan-switch{display:inline-flex;justify-content:center;max-width:100%;padding:5px;border-radius:var(--radius);background:#eaf1fb;border:1px solid #dfe8f5;gap:3px}
+#pricing .plan-switch button{font:500 15px var(--face);height:40px;padding-inline:22px;border-radius:var(--radius);letter-spacing:-.012em;color:#435673;gap:8px;flex:auto}
+#pricing .plan-switch button:hover{color:var(--accent)}
+#pricing .plan-switch button[aria-pressed=true]{color:var(--accent);background:white;box-shadow:0 2px 5px #183d7d1e,0 0 0 1px #234d9b0a}
+#pricing .plan-switch svg{width:18px;height:18px}
+#pricing .plan-grid{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;text-align:left;margin:40px auto 0;border-radius:var(--radius);border:1px solid #d5e3f6;box-shadow:0 14px 36px -16px #103d8f1a;background:white;padding-block:36px}
+#pricing [hidden]{display:none}
+#pricing article{min-width:0;padding:2px clamp(23px,2.4vw,40px)}
+#pricing article+article{border-left:1px solid #dfe8f5}
+#pricing h3{display:flex;align-items:center;gap:13px;font:600 clamp(19px,1.58vw,23px)/1.2 var(--display);letter-spacing:-.018em;margin:0}
+#pricing h3 span{display:grid;place-items:center;background:linear-gradient(145deg,#f1f7ff,#e2eeff);width:42px;height:42px;border-radius:var(--radius);color:var(--accent);flex:none}
+#pricing h3 svg{height:23px;width:23px;stroke-width:1.65}
+#pricing .rate{display:flex;flex-wrap:wrap;column-gap:9px;row-gap:2px;align-items:baseline;color:#435673;letter-spacing:-.015em;font-size:15px;margin:26px 0 12px}
+#pricing strong{font:600 clamp(34px,3vw,44px)/1.12 var(--display);letter-spacing:-.035em;white-space:nowrap}
+#pricing small{display:block;color:#435673;letter-spacing:-.01em;font-size:14px;margin-top:12px}
+@media(min-width:961px) and (max-width:1240px){
+ #pricing .plan-wrap{width:91%}
+ #pricing p{font-size:16px}
+ #pricing article{padding-inline:20px}
+ #pricing .rate{font-size:14px}
+}
+@media(max-width:960px){
+ #pricing{padding:60px 0 68px}
+ #pricing .plan-wrap{width:min(100% - 40px,680px)}
+ #pricing h2{font-size:clamp(30px,8.7vw,42px)}
+ #pricing .plan-note{margin:12px auto 21px;font-size:16px}
+ #pricing .plan-switch{width:min(100%,360px);padding:4px;gap:0}
+ #pricing .plan-switch button{font-size:14px;padding-inline:9px;height:38px;gap:6px}
+ #pricing .plan-grid{grid-auto-flow:row;padding:0 clamp(18px,4vw,30px);margin-top:26px}
+ #pricing article{padding:23px 0;position:relative}
+ #pricing article+article{border:0;border-top:1px solid #dfe8f5}
+ #pricing .rate{font-size:14px;margin:12px 0 7px;column-gap:7px}
+ #pricing strong{font-size:clamp(26px,7vw,34px)}
+ #pricing p{font-size:15px}
+ #pricing h3{gap:10px;font-size:18px}
+ #pricing h3 span{width:34px;height:34px}
+ #pricing h3 svg{width:19px;height:19px}
+ #pricing small{font-size:13px;margin-top:7px}
+}
+@media(min-width:610px) and (max-width:960px){
+ #pricing article{padding-left:56px}
+ #pricing h3 span{position:absolute;left:0;top:24px;width:40px;height:40px}
+ #pricing #personal-plans .rate{position:absolute;right:0;top:21px;margin:0}
+ #pricing #personal-plans strong{font-size:24px}
+ #pricing p{margin-top:10px}
+}
+@media(max-width:500px){
+ #closing .ea-product{display:none}
+ #closing .ea-links a[href="#demo"]{text-transform:capitalize}
+ #closing .ea-links{font-size:13px}
+}
+@media(max-width:374px){
+ #pricing .plan-wrap{width:calc(100% - 28px)}
+ #pricing .plan-switch button{font-size:13px;padding-inline:5px}
+ #pricing .plan-switch svg{width:16px}
+ #pricing .plan-grid{padding-inline:14px}
+ #closing .ea-links{font-size:12px}
+}
+</style>
 <body id="top"><div class="hero"><div class="wrap">
-<header><div class="logo"><span class="mark"><svg class="check" viewBox="0 0 24 24"><path d="M5 12.5l4.4 4.4L19.6 6.7"/></svg></span>Anti-Buro</div><nav><a href="#how-it-works" style="color:inherit;text-decoration:none">How it works</a><a href="#privacy" style="color:inherit;text-decoration:none">Privacy</a><a href="#faq" style="color:inherit;text-decoration:none">FAQ</a><a class="pv-mobile-demo" href="#demo" style="color:inherit;text-decoration:none">Product demo</a></nav><div class="tools"><button class="lang" hidden><svg class="globe" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0 M2 12h20 M12 2c5.6 5 5.6 15 0 20-5.6-5-5.6-15 0-20"/></svg> EN <svg class="down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button><button class="btn primary small">Join Waitlist</button><button class="menu"><svg class="menu" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></svg></button></div></header>
+<header><div class="logo"><span class="mark"><svg class="check" viewBox="0 0 24 24"><path d="M5 12.5l4.4 4.4L19.6 6.7"/></svg></span>Anti-Buro</div><nav><a href="#how-it-works" style="color:inherit;text-decoration:none">How it works</a><a href="#privacy" style="color:inherit;text-decoration:none">Privacy</a><a href="#pricing" style="color:inherit;text-decoration:none">Pricing</a><a href="#faq" style="color:inherit;text-decoration:none">FAQ</a><a class="pv-mobile-demo" href="#demo" style="color:inherit;text-decoration:none">Product demo</a></nav><div class="tools"><button class="lang" hidden><svg class="globe" viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 1-20 0 10 10 0 0 1 20 0 M2 12h20 M12 2c5.6 5 5.6 15 0 20-5.6-5-5.6-15 0-20"/></svg> EN <svg class="down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button><button class="btn primary small">Join Waitlist</button><button class="menu"><svg class="menu" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></svg></button></div></header>
 <main><div class="copy">
 <div class="tabs"><button class="selected"><svg class="study" viewBox="0 0 24 24"><path d="M1 9l11-5 11 5-11 5z M5 11v5q7 6 14 0v-5M22 10v6"/></svg> Students</button><button><svg class="office" viewBox="0 0 24 24"><path d="M3 21h18M5 21V4q0-2 2-2h7q2 0 2 2v17M16 9h3q2 0 2 2v10 M9 6h.1M12 6h.1M9 10h.1M12 10h.1M9 14h.1M12 14h.1M10 21v-3h1v3"/></svg> Corporate HR</button><button><svg class="people" viewBox="0 0 24 24"><path d="M15 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M12.5 7a4 4 0 1 1-8 0 4 4 0 0 1 8 0 M16 3.4a4 4 0 0 1 0 7.4 M18 15a4 4 0 0 1 4 4v2"/></svg> Citizens</button></div>
 <h1>German paperwork,<span>one step at a time.</span></h1>
@@ -1115,7 +1183,47 @@ button,.btn,.tabs button,.title,.outputname,.value{font-weight:500;letter-spacin
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('pv-open')){display(false);button.focus()}});
  document.addEventListener('focusin',e=>{if(!button.contains(e.target)&&!nav.contains(e.target))display(false)});
 })();
-</script><section id="faq" aria-labelledby="faq-title">
+</script><section id="pricing" aria-labelledby="price-title">
+ <div class="plan-wrap">
+  <h2 id="price-title">Estimated <span>pricing.</span></h2>
+  <p class="plan-note">The demo is free. Prices may change before launch.</p>
+  <div class="plan-switch" role="group" aria-label="Show estimates for">
+   <button type="button" aria-controls="personal-plans" aria-pressed="true"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4.5 21v-2a5 5 0 0 1 5-5h5a5 5 0 0 1 5 5v2"/></svg>Individuals</button>
+   <button type="button" aria-controls="org-plans" aria-pressed="false"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 21h18M5 21V4q0-2 2-2h7q2 0 2 2v17M16 9h3q2 0 2 2v10 M9 6h.1M12 6h.1M9 10h.1M12 10h.1M9 14h.1M12 14h.1M10 21v-3h1v3"/></svg>Organizations</button>
+  </div>
+  <div class="plan-grid" id="personal-plans" role="group" aria-label="Individual estimates">
+   <article>
+    <h3><span><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="18" rx="2"/><rect x="9" y="2" width="6" height="4" rx="1" fill="#edf5ff"/><path d="m8 13 3 3 5-6"/></svg></span>Basic checklists</h3>
+    <div class="rate"><strong>Free</strong></div>
+    <p>Find out which documents to gather before you start an application.</p>
+   </article>
+   <article>
+    <h3><span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14 2H6Q4 2 4 4v16q0 2 2 2h12q2 0 2-2V8zM14 2v6h6M8 12h8M8 16h6"/></svg></span>One application</h3>
+    <div class="rate"><strong>€29–€79</strong> per bundle</div>
+    <p>Get guided help with one application, such as a residence permit or Elterngeld.</p>
+   </article>
+   <article>
+    <h3><span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2l8 3v6q0 7-8 11-8-4-8-11V5zM9 12l2 2 4-4"/></svg></span>Annual subscription</h3>
+    <div class="rate"><strong>€9.99</strong> per month</div>
+    <p>Access all forms, deadline reminders and your document vault.</p>
+    <small>€119.88 billed annually</small>
+   </article>
+  </div>
+  <div class="plan-grid" id="org-plans" role="group" aria-label="Organization estimates" hidden>
+   <article>
+    <h3><span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 8h18L12 2zM6 11v7M12 11v7M18 11v7M3 21h18"/></svg></span>Universities</h3>
+    <div class="rate"><strong>€5,000–€15,000</strong> per year</div>
+    <p>Track applications and deadlines for incoming students. Pricing depends on cohort size.</p>
+   </article>
+   <article>
+    <h3><span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 7h16q2 0 2 2v10q0 2-2 2H4q-2 0-2-2V9q0-2 2-2M8 7V5q0-2 2-2h4q2 0 2 2v2M2 12q10 4 20 0M12 13v3"/></svg></span>Corporate HR</h3>
+    <div class="rate"><strong>€10,000–€50,000</strong> per year</div>
+    <p>Manage unlimited employee relocations and track visa and EU Blue Card applications across your company.</p>
+   </article>
+  </div>
+ </div>
+</section>
+<section id="faq" aria-labelledby="faq-title">
  <div class="faq-wrap">
   <h2 id="faq-title">Frequently asked <span>questions.</span></h2>
   <div class="faq-list">
@@ -1141,7 +1249,7 @@ button,.btn,.tabs button,.title,.outputname,.value{font-weight:500;letter-spacin
     </details>
     <details>
      <summary><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 5.5a8.8 8.8 0 1 0 0 13M3 10h13M3 14h12"/></svg><span>How much will it cost?</span><i aria-hidden="true"></i></summary>
-     <p>The demo is free. We plan to keep basic checklists free and offer paid bundles for individual applications. Universities and employers will have separate plans.</p>
+     <p>The demo is free, and we plan to keep basic checklists free. You’ll be able to pay for one application or choose an annual subscription. Universities and employers will have separate plans. <a href="#pricing">See estimated pricing</a>.</p>
     </details>
   </div>
  </div>
@@ -1162,7 +1270,7 @@ button,.btn,.tabs button,.title,.outputname,.value{font-weight:500;letter-spacin
   <div class="ea-row">
    <a class="logo" href="#top" aria-label="Anti-Buro home"><span class="mark"><svg xmlns="http://www.w3.org/2000/svg" class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.4 4.4L19.6 6.7"/></svg></span>Anti-Buro</a>
    <div class="ea-links" role="navigation" aria-label="Footer">
-    <a href="#how-it-works">How it works</a><a href="#demo">Product demo</a><a href="#privacy">Privacy</a><a href="#faq">FAQ</a>
+    <a href="#how-it-works">How it works</a><a href="#demo"><span class="ea-product">Product&nbsp;</span>demo</a><a href="#privacy">Privacy</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a>
    </div>
    <a class="ea-up" href="#top" aria-label="Back to top"><svg xmlns="http://www.w3.org/2000/svg" class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M13 5l7 7-7 7"/></svg></a>
   </div>
@@ -1317,7 +1425,16 @@ button,.btn,.tabs button,.title,.outputname,.value{font-weight:500;letter-spacin
    if(state.step===3){drafts[active]=newDraft();go(0)}
    else go(state.editing?3:state.step+1);
  };
+ const priceButtons=all('#pricing .plan-switch button');
+ function showPlans(index){
+   priceButtons.forEach((b,i)=>{
+     b.setAttribute('aria-pressed',String(i===index));
+     document.getElementById(b.getAttribute('aria-controls')).hidden=i!==index;
+   });
+ }
+ priceButtons.forEach((button,i)=>button.onclick=()=>showPlans(i));
  function sync(n){
+   showPlans(n===1?1:0);
   active=n;
   const a=audience[n];
   document.title='Anti-Buro · '+a[0];
